@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nadirxan_BMW | Ultimate Driving Machine</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Ruziyev_<span>BMW</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-item active">Asosiy</a></li>
+                <li><a href="#cars" class="nav-item">Modellar</a></li>
+                <li><a href="#services" class="nav-item">Servis</a></li>
+                <li><a href="#contact" class="nav-item">Bog'lanish</a></li>
+                <li><a href="#buy" class="nav-item buy-btn-nav">Sotib Olish</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="home" class="page-section">
+            <div class="hero-content">
+                <h1>Nadirxan DRIVING </h1>
+                <p>Kelajak texnologiyasi va cheksiz quvvat uyg'unligi. Nadirxan_BMW bilan yangi davr tezligini his eting.</p>
+                <a href="#cars" class="btn-primary">Modellarni Ko'rish</a>
+            </div>
+        </section>
+
+        <section id="cars" class="page-section">
+            <h2 class="section-title">BMW Eksklyuziv Modellari</h2>
+            <div class="cars-grid">
+                
+                <div class="car-card" onclick="openModal('m5')">
+                    <div class="car-img-container">
+                        <img src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=800&q=80" alt="BMW M5 Competition">
+                    </div>
+                    <div class="car-info">
+                        <h3>BMW M5 Competition</h3>
+                        <p>Quvvat: 625 ot kuchi</p>
+                        <span class="more-link">Batafsil ma'lumot <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+
+                <div class="car-card" onclick="openModal('i7')">
+                    <div class="car-img-container">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC1p5qui4qi51rDolNjWFgi5cJwTJInTzg5Q&s?auto=format&fit=crop&w=800&q=80" alt="BMW i7 M70">
+                    </div>
+                    <div class="car-info">
+                        <h3>BMW i7 M70 (Electric)</h3>
+                        <p>Masofa (WLTP): 560 km</p>
+                        <span class="more-link">Batafsil ma'lumot <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+
+                <div class="car-card" onclick="openModal('xm')">
+                    <div class="car-img-container">
+                        <img src="https://cdn.bmwblog.com/wp-content/uploads/2022/12/bmw-xm-toronto-red-00.jpg?auto=format&fit=crop&w=800&q=80" alt="BMW XM">
+                    </div>
+                    <div class="car-info">
+                        <h3>BMW XM Label Red</h3>
+                        <p>Gibrid quvvat: 748 ot kuchi</p>
+                        <span class="more-link">Batafsil ma'lumot <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="services" class="page-section">
+            <h2 class="section-title">Professional Servis Xizmatlari</h2>
+            <div class="services-grid">
+                <div class="service-box">
+                    <i class="fas fa-tools"></i>
+                    <h3>Texnik Ko'rik</h3>
+                    <p>BMW original diagnostika uskunalari yordamida avtomobilingizni to'liq skanerlash va tekshirish xizmati.</p>
+                </div>
+                <div class="service-box">
+                    <i class="fas fa-oil-can"></i>
+                    <h3>Moy va Filtrlar</h3>
+                    <p>Faqatgina original BMW Group motor moylari va zavod tomonidan sertifikatlangan filtrlardan foydalanish.</p>
+                </div>
+                <div class="service-box">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Dasturiy Yangilanish</h3>
+                    <p>Avtomobilingiz boshqaruv bloklarini (ECU) eng so'nggi rasmiy zavod proshivkalari bilan konfiguratsiya qilish.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="page-section">
+            <h2 class="section-title">Biz Bilan Bog'lanish</h2>
+            <div class="contact-container">
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Xabaringiz muvaffaqiyatli qabul qilindi!');">
+                    <input type="text" placeholder="Ismingiz" required>
+                    <input type="email" placeholder="Email manzilingiz" required>
+                    <textarea placeholder="Xabaringiz yoki savolingiz..." rows="5" required></textarea>
+                    <button type="submit" class="btn-primary">Xabarni Yuborish</button>
+                </form>
+                <div class="contact-info">
+                    <h3>Nadirxan BMW Official Center</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Toshkent sh., Amir Temur ko'chasi, 105-uy</p>
+                    <p><i class="fas fa-phone"></i> +998 (99) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> info@nadirxan-bmw.uz</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="buy" class="page-section">
+            <h2 class="section-title">Onlayn Buyurtma Berish</h2>
+            <div class="buy-container">
+                <div class="order-box">
+                    <h3>Premium Konfigurator</h3>
+                    
+                    <label for="car-select">Modelni tanlang:</label>
+                    <select id="car-select">
+                        <option>BMW M5 Competition</option>
+                        <option>BMW i7 M70 Electric</option>
+                        <option>BMW XM Label Red</option>
+                    </select>
+
+                    <label for="color-select">Kuzov Rangi:</label>
+                    <select id="color-select">
+                        <option>M Frozen Deep Carbon (Matoviy)</option>
+                        <option>Alpine White (Toza Oq)</option>
+                        <option>Phytonic Blue (Flakon Ko'k)</option>
+                    </select>
+
+                    <button class="btn-primary order-submit-btn" onclick="alert('Buyurtmangiz tizimga kiritildi. Menejerlarimiz tez orada aloqaga chiqishadi.')">Buyurtmani Tasdiqlash</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="carModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-body" id="modal-body-content">
+                </div>
+        </div>
+    </div>
+ <script src="script.js"></script>
+</body>
+</html>
